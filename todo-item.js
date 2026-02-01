@@ -14,10 +14,6 @@ template.innerHTML = `
     <div class="delete">✕</div>
   </li>
   <style>
-    ul {
-      padding: 0;
-    }
-
     li {
       list-style: none;
       display: flex;
