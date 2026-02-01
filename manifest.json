@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "TODO List (WIP / DONE)",
+  "version": "1.0",
+  "description": "Simple TODO list with WIP & DONE checkboxes",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": [
+    "storage"
+  ]
+}
